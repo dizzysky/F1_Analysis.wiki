@@ -1,1 +1,1 @@
-Live Link [https://dizzysky.github.io/F1_Analysis/]
+[Live Link](https://dizzysky.github.io/F1_Analysis/)
